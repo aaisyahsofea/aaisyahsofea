@@ -8,7 +8,7 @@
 ## 👩‍💻 About Me
 - 🎓 I am currently pursuing a **Bachelor of Computer Science (Data Engineering) with Honours** at Universiti Teknologi Malaysia (UTM).
 - 🔭 I am actively strengthening my core programming skills and exploring data management concepts.
-- 🌱 Currently learning **GitHub** & core programming languages (* SQL, Java, C++*).
+- 🌱 Currently learning **GitHub** & core programming languages (*SQL, Java, C++*).
 - 💡 Interested in **data processing, data analytics,** and **building efficient data pipelines**.
 
 ---
