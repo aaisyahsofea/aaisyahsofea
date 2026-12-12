@@ -26,32 +26,44 @@
 
 ---
 
----
-
 ## 👩‍💻 About Me
-- 🎓 I am currently pursuing a **Bachelor of Computer Science (Data Engineering) with Honours** at Universiti Teknologi Malaysia (UTM).
-- 🔭 I am actively strengthening my core programming skills and exploring data management concepts.
-- 🌱 Currently learning **GitHub** & core programming languages (*SQL, Java, C++*).
-- 💡 Interested in **data processing, data analytics,** and **building efficient data pipelines**.
+
+<img align="right" width="380" src="https://github-readme-stats.vercel.app/api?username=aaisyhsofea&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+I like understanding how things work beneath the surface—from **digital logic gates** up to **scalable data pipelines**. 
+
+This GitHub is my digital workspace for:
+- 💻 **Code & Systems** (`C++`, `JavaScript`, `SQL`)
+- 📊 **Data Engineering** case studies & workflows
+- 📝 **Academic Writing** & structured research notes
+
+<br clear="right"/>
 
 ---
 
-## 🛠️ Skills
+<table>
+<tr>
+<td valign="top" width="55%">
 
-### 💻 Programming & Web
--  JavaScript | C++ 
+### 📖 Current Subjects
 
-### ⚙️ Tools & Platforms
-- **Version Control:** Git & GitHub
+- `Computer System & Organisation`
+- `Data Engineering`
+- `Fundamental Programming`
+- `Introduction to Cloud Computing`
+- `Discrete Structure`
 
----
+</td>
+<td valign="top" width="45%">
 
-## 🙌 Connect with Me
+### 💼 Experience
 
-Feel free to connect or collaborate!
+- **SUSKOM '26** — *Registration Unit*
+- **Code Rush '27** — *Multimedia Unit*
 
-[![Email Me](https://img.shields.io/badge/Email-nur.aisyah.sofea%40graduate.utm.my-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nur.aisyah.sofea@graduate.utm.my?subject=Academic%20Collaboration%20%2F%20Inquiry)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aisyah-sofea-ismail)
+</td>
+</tr>
+</table>
 
 ---
 
