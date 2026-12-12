@@ -23,11 +23,12 @@
 
 ---
 
-## 👐 Connect with Me
+## 🙌 Connect with Me
+
 Feel free to connect or collaborate!
 
-- ✉️ **Email:** [nur.aisyah.sofea@graduate.utm.my](mailto:nur.aisyah.sofea@graduate.utm.my)
-- 💼 **LinkedIn:** https://www.linkedin.com/in/aisyah-sofea-ismail
+[![Email Me](https://img.shields.io/badge/Email-nur.aisyah.sofea%40graduate.utm.my-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nur.aisyah.sofea@graduate.utm.my?subject=Academic%20Collaboration%20%2F%20Inquiry)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aisyah-sofea-ismai)
 
 ---
 
