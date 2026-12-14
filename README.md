@@ -65,7 +65,6 @@ This GitHub is my digital workspace for:
 | Course Code | Course Name |
 | :--- | :--- |
 | **SCSC1013-01** | Computer System and Organization |
-| **SECR1013-01** | Digital Logic |
 | **SCSE1013-07** | Fundamental Programming Concepts |
 | **SCSS1013-03** | Discrete Structure |
 | **SCST1053-03** | Introduction to Cloud Computing |
