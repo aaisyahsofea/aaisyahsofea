@@ -26,44 +26,60 @@
 
 ---
 
-## 👩‍💻 About Me
+### 👩‍💻 About Me
 
-<img align="right" width="380" src="https://github-readme-stats.vercel.app/api?username=aaisyhsofea&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-I like understanding how things work beneath the surface—from **digital logic gates** up to **scalable data pipelines**. 
+I like understanding how things work beneath the surface—from **digital logic gates** up to **scalable data pipelines**.
 
 This GitHub is my digital workspace for:
-- 💻 **Code & Systems** (`C++`, `JavaScript`, `SQL`)
-- 📊 **Data Engineering** case studies & workflows
-- 📝 **Academic Writing** & structured research notes
-
-<br clear="right"/>
+* 💻 **Code & Systems** (`C++`, `JavaScript`, `SQL`)
+* 📊 **Data Engineering** case studies & workflows
+* 📝 **Academic Writing** & structured research notes
 
 ---
 
-<table>
-<tr>
-<td valign="top" width="55%">
+### 🛠️ Tech Stack & Tools
 
-### 📖 Current Subjects
+**Familiar With (Basics)**
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-- `Computer System & Organisation`
-- `Data Engineering`
-- `Fundamental Programming`
-- `Introduction to Cloud Computing`
-- `Discrete Structure`
+**Currently Exploring**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-</td>
-<td valign="top" width="45%">
+---
+
+### 🎓 Education
+
+* **Universiti Teknologi Malaysia (UTM)** – Johor Bahru, Johor *(Oct 2026 – Present)*
+  * Bachelor of Computer Science (Data Engineering) with Honours
+* **Kolej Matrikulasi Kedah** *(June 2025 – May 2026)*
+  * Physical Science (1-year programme)
+
+---
+
+### 📚 Current Courses (2026/2027)
+
+| Course Code | Course Name |
+| :--- | :--- |
+| **SCSC1013-01** | Computer System and Organization |
+| **SECR1013-01** | Digital Logic |
+| **SCSE1013-07** | Fundamental Programming Concepts |
+| **SCSS1013-03** | Discrete Structure |
+| **SCST1053-03** | Introduction to Cloud Computing |
+| **SCST1133-01** | Data Engineering Ecosystem |
+| **ULRS1132-24** | Malaysian Nation-State Aspiration |
+
+---
 
 ### 💼 Experience
 
-- **SUSKOM '26** — *Registration Unit*
-- **Code Rush '27** — *Multimedia Unit*
+* **SUSKOM '26** — *Registration Unit*
+* **Code Rush '27** — *Multimedia Unit*
 
-</td>
-</tr>
-</table>
+
 
 ---
 
