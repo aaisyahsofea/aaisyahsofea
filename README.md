@@ -82,4 +82,12 @@ This GitHub is my digital workspace for:
 
 ---
 
+### 🔥 GitHub Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=aaisyahsofea&theme=tokyonight&hide_border=true&fire=FF6B00&ring=FF6B00&currStreakNum=FFFFFF" alt="GitHub Streak" />
+</div>
+
+---
+
 
