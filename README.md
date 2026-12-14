@@ -78,8 +78,8 @@ This GitHub is my digital workspace for:
 
 * **SUSKOM '26** — *Registration Unit*
 * **Code Rush '27** — *Multimedia Unit*
-
-
+* **Code '27** — *Activity Unit*
+* **Run Ponti Run** — *Sponsor Unit*
 
 ---
 
