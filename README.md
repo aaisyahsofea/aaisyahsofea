@@ -80,7 +80,7 @@ This GitHub is my digital workspace for:
 * **Code '27** — *Activity Unit*
 * **Run Ponti Run** — *Sponsor Unit*
 
----
+----
 
 ### 🔥 GitHub Streak
 
